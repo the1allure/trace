@@ -21,7 +21,7 @@
 2. Install the color dependency:
 
 ```bash
-go get https://github.com
+go get https://github.com/the1allure/trace
 ```
 
 ---
@@ -35,7 +35,7 @@ package main
 
 import (
 	"errors"
-	"your-module/trace"
+	"github.com/the1allure/trace"
 )
 
 func main() {
@@ -66,7 +66,7 @@ package main
 import (
 	"errors"
 	"log"
-	"your-module/trace"
+	"github.com/the1allure/trace"
 )
 
 func main() {
