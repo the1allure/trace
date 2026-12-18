@@ -26,8 +26,8 @@ import (
 )
 
 const (
-	// Format string for log lines: "<filename>:->[<function>]:<line>|<message>\n"
-	placeholder = "%s:->[%s]:%d|%v\n"
+	// Format string for log lines: "<filename>:→[<function>]:<line>|<message>\n"
+	placeholder = "%s:→[%s]:%d|%v\n"
 	// Fallback file path if dynamic log path generation fails.
 	defaultPath = "./data/logs/log.log"
 	// Prefix tag written to log files when an error is present.
@@ -143,7 +143,7 @@ func (t *Tracer) Trace(msg string, x error) string {
 	// Strips the full package path, keeping only the package.Function name.
 	function := filepath.Base(frame.Function)
 
-	// Formats the trace string using the constant template: "file:->[func]:line|msg\n".
+	// Formats the trace string using the constant template: "file:→[func]:line|msg\n".
 	traceln := fmt.Sprintf(placeholder, file, function, frame.Line, msg)
 
 	// Checks if an error was passed into Trace.
