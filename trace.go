@@ -27,7 +27,7 @@ import (
 
 const (
 	// Format string for log lines: "<filename>:→[<function>]:<line>|<message>\n"
-	placeholder = "%s:→[%s]:%d|%v\n"
+	placeholder = "%s:→[%s]:%d|%v"
 	// Fallback file path if dynamic log path generation fails.
 	defaultPath = "./data/logs/log.log"
 	// Prefix tag written to log files when an error is present.
