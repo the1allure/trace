@@ -15,6 +15,9 @@ import (
 	"github.com/fatih/color"
 )
 
+//
+//
+
 const (
 	// Removed trailing '\n' so fmt.Println / log.Println do not create double blank lines
 	placeholder = "%s:→ [%s]:%d|%v"
