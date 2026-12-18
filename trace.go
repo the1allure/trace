@@ -12,7 +12,7 @@ import (
 	"time"
 	"unsafe"
 
-	"https://github.com"
+	"github.com/fatih/color"
 )
 
 const (
